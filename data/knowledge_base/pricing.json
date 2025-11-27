@@ -1,0 +1,48 @@
+{
+  "currency": "USD",
+  "trial_days": 30,
+  "plans": [
+    {
+      "name": "Starter",
+      "price": 99,
+      "billing": "monthly",
+      "description": "Perfect for small businesses",
+      "features": [
+        "Up to 5 technicians",
+        "100 requests/month",
+        "AI Chat Assistant",
+        "Mobile Apps",
+        "Email Support"
+      ]
+    },
+    {
+      "name": "Professional",
+      "price": 299,
+      "billing": "monthly",
+      "description": "For growing service companies",
+      "features": [
+        "Up to 25 technicians",
+        "Unlimited requests",
+        "AI Chat + Voice",
+        "Custom Branding",
+        "Priority Support",
+        "Advanced Analytics"
+      ],
+      "popular": true
+    },
+    {
+      "name": "Enterprise",
+      "price": "Custom",
+      "billing": "monthly",
+      "description": "For large organizations",
+      "features": [
+        "Unlimited technicians",
+        "Unlimited requests",
+        "Multi-location support",
+        "Custom integrations",
+        "Dedicated support",
+        "SLA guarantee"
+      ]
+    }
+  ]
+}

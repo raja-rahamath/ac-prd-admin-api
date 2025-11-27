@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What is AgentCare?",
+    "answer": "AgentCare is an AI-powered maintenance service management platform that helps businesses automate customer interactions, manage service requests, schedule technicians, and handle invoicing - all in one place."
+  },
+  {
+    "question": "How does the free trial work?",
+    "answer": "Our free trial gives you full access to all features for 30 days. No credit card is required to start. You can upgrade to a paid plan anytime during or after the trial."
+  },
+  {
+    "question": "Can I integrate AgentCare with my existing systems?",
+    "answer": "Yes! AgentCare offers APIs and integrations with popular tools like QuickBooks, Zapier, and various CRM systems. Enterprise plans include custom integration support."
+  },
+  {
+    "question": "Is my data secure?",
+    "answer": "Absolutely. AgentCare uses enterprise-grade security with SSL encryption, regular backups, and compliance with international data protection standards."
+  },
+  {
+    "question": "What support do you offer?",
+    "answer": "We offer email support for all plans, priority support for Professional plans, and dedicated account managers for Enterprise customers. We also have extensive documentation and video tutorials."
+  },
+  {
+    "question": "Can I cancel anytime?",
+    "answer": "Yes, you can cancel your subscription at any time. There are no long-term contracts or cancellation fees."
+  },
+  {
+    "question": "Do you support Arabic language?",
+    "answer": "Yes! AgentCare fully supports Arabic with right-to-left interface and Arabic-speaking AI assistants."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit cards (Visa, MasterCard, American Express), as well as bank transfers for Enterprise plans."
+  }
+]

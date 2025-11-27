@@ -1,0 +1,20 @@
+{
+  "name": "AgentCare",
+  "tagline": "AI-Powered Maintenance Service Management",
+  "description": "AgentCare is a comprehensive AI-powered platform for maintenance service management. It helps businesses streamline operations, automate customer interactions, and manage service requests efficiently.",
+  "key_benefits": [
+    "AI-powered customer support 24/7",
+    "Automated service request management",
+    "Real-time technician tracking",
+    "Smart scheduling and dispatch",
+    "Automated invoicing and payments",
+    "Comprehensive analytics and reporting"
+  ],
+  "target_audience": [
+    "Property management companies",
+    "Facility management services",
+    "Home maintenance providers",
+    "HVAC and plumbing services",
+    "Electrical maintenance companies"
+  ]
+}

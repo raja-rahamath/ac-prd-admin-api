@@ -1,0 +1,32 @@
+[
+  {
+    "name": "AI-Powered Assistant",
+    "description": "Intelligent AI chatbot that handles customer inquiries, creates service requests, and provides instant support 24/7.",
+    "icon": "robot"
+  },
+  {
+    "name": "Real-Time Tracking",
+    "description": "Track service requests, technician locations, and job progress in real-time from anywhere.",
+    "icon": "location"
+  },
+  {
+    "name": "Smart Scheduling",
+    "description": "Automatically assign the right technician based on skills, location, and availability.",
+    "icon": "calendar"
+  },
+  {
+    "name": "Mobile Apps",
+    "description": "Native mobile apps for customers, technicians, and managers on iOS and Android.",
+    "icon": "mobile"
+  },
+  {
+    "name": "Automated Invoicing",
+    "description": "Generate and send invoices automatically when jobs are completed. Accept payments online.",
+    "icon": "invoice"
+  },
+  {
+    "name": "Analytics Dashboard",
+    "description": "Gain insights into operations with detailed reports and performance dashboards.",
+    "icon": "chart"
+  }
+]
